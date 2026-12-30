@@ -219,4 +219,3 @@ if not ok or not result then
 end
 
 return ok and result == true
-loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/c101a5bc13f1fb7350d6edeb489808c7.lua"))()
